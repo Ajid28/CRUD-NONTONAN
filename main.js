@@ -10,3 +10,14 @@ import {
   doc,
   getDoc
 } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore.js"
+
+// GANTI DENGAN FIREBASE CONFIG ANDA
+const firebaseConfig = {
+  apiKey: "AIzaSyBleSI4Embqmz0yRkvAjWNxzQwXc9yyOTg",
+  authDomain: "insancemerlang-e8050.firebaseapp.com",
+  projectId: "insancemerlang-e8050",
+  storageBucket: "insancemerlang-e8050.firebasestorage.app",
+  messagingSenderId: "1098824922175",
+  appId: "1:1098824922175:web:fd9ac9be68435ebbba748a"
+};
+
