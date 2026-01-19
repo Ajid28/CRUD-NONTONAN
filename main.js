@@ -28,3 +28,4 @@ const filmCollection = collection(db, "film")
 //fungsi untuk menampilkan daftar film dan drama
 exfort async function daftarFilm() {
 }
+
