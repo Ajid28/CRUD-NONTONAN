@@ -19,5 +19,7 @@ const firebaseConfig = {
   storageBucket: "insancemerlang-e8050.firebasestorage.app",
   messagingSenderId: "1098824922175",
   appId: "1:1098824922175:web:fd9ac9be68435ebbba748a"
-};
-
+}
+const app = initializeApp(firebaseConfig)
+const db = getFirestore(app)
+const filmCollection = collection(db, "film")
